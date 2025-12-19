@@ -1,0 +1,7 @@
+psycopg2-binary
+pandas
+matplotlib
+seaborn
+python-dotenv
+code requirements.txt
+sqlalchemy
